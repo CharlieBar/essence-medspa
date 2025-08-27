@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Chemical Peel Levels Explained: Light vs Medium vs Deep | Essence MedSpa Blog</title>
+  <meta name="description" content="Confused by all the peel types? Here’s a simple breakdown of light, medium, and deep chemical peels—and how to choose the right one for your skin." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="canonical" href="https://essence-medspa.com/blog/chemical-peel-levels/">
+  <meta property="og:title" content="Chemical Peel Levels Explained: Light vs Medium vs Deep">
+  <meta property="og:description" content="Light? Medium? Deep? We break down the difference and what you can expect from each type of chemical peel.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://essence-medspa.com/blog/chemical-peel-levels/">
+  <meta property="og:image" content="https://essence-medspa.com/images/blog/chemical-peel-levels-3x2.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <!--#include virtual="/partials/header.html" -->
+
+  <main id="main-content">
+    <section class="container" aria-labelledby="post-title">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> / <a href="/blog/">Blog</a> / <span>Chemical Peel Levels</span>
+      </nav>
+
+      <div class="pill">Facials</div>
+      <h1 id="post-title" class="post-title">Chemical Peel Levels Explained: Light vs Medium vs Deep</h1>
+
+      <div class="meta">
+        <span class="pill" id="postDate" data-date="2025-08-17">Aug 17, 2025</span>
+        <span class="pill" id="readingTime">— min read</span>
+        <span class="pill">By Essence MedSpa</span>
+        <span class="pill">chemical peel, skincare, exfoliation</span>
+      </div>
+
+      <img class="hero-img" src="/images/blog/chemical-peel-levels-3x2.jpg" alt="Esthetician applying chemical peel treatment to client’s face in a clinical-glam medspa setting">
+    </section>
+
+    <section class="container layout">
+      <article class="post" id="article">
+        <p class="lead">Chemical peels are not one-size-fits-all. Here's how to pick the perfect peel—whether you want a glow-up, a collagen boost, or a deep resurfacing reset.</p>
+
+        <h2>Light Peels</h2>
+        <p>Also called “lunchtime peels,” these gently exfoliate the top layer of skin using mild acids like alpha hydroxy acid (AHA). No downtime. Great for dull skin, light discoloration, or prepping for events.</p>
+
+        <h2>Medium Peels</h2>
+        <p>Penetrates deeper to target acne scars, fine lines, and sun damage. Often uses trichloroacetic acid (TCA). Expect some redness and 3–5 days of peeling. Results are more noticeable than light peels.</p>
+
+        <h2>Deep Peels</h2>
+        <p>These go all the way to the middle layer of skin. Used for deeper wrinkles, severe sun damage, or pre-cancerous growths. Often requires sedation and weeks of healing. Results are dramatic but recovery is significant.</p>
+
+        <h2>How to Choose the Right Peel</h2>
+        <ul>
+          <li><strong>Light Peel:</strong> You want a quick glow with no downtime</li>
+          <li><strong>Medium Peel:</strong> You have stubborn texture or hyperpigmentation</li>
+          <li><strong>Deep Peel:</strong> You’re targeting severe aging or skin conditions and okay with downtime</li>
+        </ul>
+
+        <h2>Post-Peel Care Tips</h2>
+        <ul>
+          <li>Stay out of the sun—your skin is more sensitive</li>
+          <li>Use gentle, fragrance-free products only</li>
+          <li>No picking or peeling—let it slough naturally</li>
+          <li>Apply moisturizer and sunscreen religiously</li>
+        </ul>
+
+        <div class="back-row" role="navigation" aria-label="Post navigation">
+          <a class="btn" href="/blog/">← Back to Blog</a>
+          <div class="prevnext">
+            <a class="btn" rel="prev" href="/blog/botox-aftercare/">← Botox Aftercare</a>
+            <!-- <a class="btn" rel="next" href="/blog/prp-vs-vampire-facial/">PRP vs Vampire Facial →</a> -->
+          </div>
+        </div>
+      </article>
+
+      <aside class="toc" aria-label="Table of contents">
+        <h3>On this page</h3>
+        <ol id="tocList"></ol>
+      </aside>
+    </section>
+  </main>
+
+  <!--#include virtual="/partials/footer.html" -->
+
+  <script>
+    (function(){
+      const article = document.getElementById('article');
+      const words = (article.innerText || '').trim().split(/\s+/).length;
+      document.getElementById('readingTime').textContent = Math.max(1, Math.round(words/200)) + ' min read';
+      const toc = document.getElementById('tocList');
+      article.querySelectorAll('h2, h3').forEach((h,i)=>{
+        if(!h.id) h.id = 'h-'+(i+1);
+        const li=document.createElement('li');
+        if(h.tagName==='H3') li.style.marginLeft='12px';
+        const a=document.createElement('a'); a.href='#'+h.id; a.textContent=h.textContent;
+        li.appendChild(a); toc.appendChild(li);
+      });
+    })();
+  </script>
+</body>
+</html>

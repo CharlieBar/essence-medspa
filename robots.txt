@@ -1,0 +1,12 @@
+
+# robots.txt for Essence Medspa
+#
+# This file tells web crawlers what parts of your site they
+# can access. We allow all pages to be crawled by default.
+
+User-agent: *
+Allow: /
+
+# Specify the location of your sitemap. Update the domain
+# below to match your production domain.
+Sitemap: https://essence-medspa.com/sitemap.xml

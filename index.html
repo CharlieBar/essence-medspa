@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essence Medspa & Wellness Center | Luxury Medspa Chicago | Jefferson Park</title>
+    <meta name="description" content="Chicago's premier medspa & wellness center in Jefferson Park. Experience luxury Botox, facials, massage & body treatments. Medical-grade results in a serene environment.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --accent: #06b6d4;
+            --success: #10b981;
+            --background: #ffffff;
+            --surface: #f8fafc;
+            --ink: #0f172a;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --radius: 8px;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            color: var(--ink);
+            line-height: 1.6;
+            background-color: var(--background);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+        }
+
+        h2 {
+            font-size: clamp(2rem, 4vw, 2.75rem);
+        }
+
+        h3 {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            color: var(--muted);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 28px;
+            font-weight: 500;
+            border-radius: var(--radius);
+            text-decoration: none;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            min-height: 44px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Badges */
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 100px;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        .badge-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            color: white;
+        }
+
+        .badge-success {
+            background-color: var(--success);
+            color: white;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: var(--background);
+            box-shadow: var(--shadow);
+            z-index: 100;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--ink);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--ink);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            background: radial-gradient(circle at top right, rgba(99, 102, 241, 0.05) 0%, transparent 50%);
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 1.5rem;
+        }
+
+        .hero-badge {
+            margin-bottom: 1rem;
+        }
+
+        .hero-subtitle {
+            max-width: 65ch;
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-alt {
+            background-color: var(--surface);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        /* Split Layout */
+        .split {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+        }
+
+        .split-reverse {
+            flex-direction: row-reverse;
+        }
+
+        .split-content, .split-image {
+            flex: 1;
+        }
+
+        .split-image img {
+            width: 100%;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        /* Grid Layout */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        /* Cards */
+        .card {
+            background: var(--background);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .card-image {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .card:hover .card-image img {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: var(--radius);
+            text-align: center;
+        }
+
+        .feature-card h3 {
+            color: white;
+        }
+
+        .feature-card p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        /* Pills */
+        .pill {
+            display: inline-block;
+            padding: 4px 12px;
+            background-color: rgba(99, 102, 241, 0.1);
+            color: var(--primary);
+            border-radius: 100px;
+            font-size: 0.875rem;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* FAQ */
+        .faq-item {
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq-question {
+            padding: 1rem 0;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            padding-bottom: 1rem;
+            color: var(--muted);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--ink);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .footer-column h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+            font-size: 1.25rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .grid-3 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: var(--background);
+                flex-direction: column;
+                padding: 1rem;
+                box-shadow: var(--shadow);
+            }
+            
+            .nav-menu.active {
+                display: flex;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .split, .split-reverse {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            
+            .hero-cta {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            .btn {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="/" class="logo">Essence Medspa & Wellness</a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="/" class="nav-link">Home</a></li>
+                    <li><a href="/services" class="nav-link">Services</a></li>
+                    <li><a href="/about" class="nav-link">About</a></li>
+                    <li><a href="/blog" class="nav-link">Blog</a></li>
+                    <li><a href="/products" class="nav-link">Products</a></li>
+                    <li><a href="/gift-cards" class="nav-link">Gift Cards</a></li>
+                    <li><a href="/contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <span class="badge badge-primary">Luxury Medspa Experience</span>
+                <h1>Chicago's Premier <span class="text-gradient">Medspa & Wellness</span> Center</h1>
+                <p class="hero-subtitle">Experience medical-grade aesthetic treatments and holistic wellness services in our serene Jefferson Park sanctuary. Achieve radiant skin and renewed vitality with our expert team.</p>
+                <div class="hero-cta">
+                    <a href="/book-now" class="btn btn-primary">Book Consultation</a>
+                    <a href="tel:17735551234" class="btn btn-outline">Call (773) 555-1234</a>
+                </div>
+                <span class="badge badge-success">6413 N Kinzua Ave, Chicago, IL</span>
+            </div>
+        </section>
+
+        <!-- Featured Services -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Signature Treatments</h2>
+                    <p>Premium medspa services delivering exceptional results</p>
+                </div>
+                
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="/images/medspa/hydrafacial-treatment.jpg" alt="HydraFacial treatment at Essence Medspa Chicago">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">HydraFacial Chicago</h3>
+                            <p>Multi-step treatment that cleanses, exfoliates, extracts, and hydrates your skin with patented vortex technology.</p>
+                            <a href="/hydrafacial-chicago" class="btn btn-outline">Learn More</a>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="/images/medspa/botox-treatment.jpg" alt="Botox treatment at Essence Medspa Chicago">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Botox & Fillers</h3>
+                            <p>Smooth wrinkles and restore volume with our expertly administered injectables for natural-looking results.</p>
+                            <a href="/botox-chicago" class="btn btn-outline">Learn More</a>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="/images/medspa/massage-therapy.jpg" alt="Therapeutic massage at Essence Medspa Chicago">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Therapeutic Massage</h3>
+                            <p>Relieve tension, reduce stress, and promote healing with our customized massage therapy sessions.</p>
+                            <a href="/massage-therapy-chicago" class="btn btn-outline">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="/services" class="btn btn-primary">View All Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Why Choose Essence Medspa</h2>
+                    <p>Experience the difference of our patient-centered approach</p>
+                </div>
+                
+                <div class="grid-3">
+                    <div class="feature-card">
+                        <h3>Medical Expertise</h3>
+                        <p>Our treatments are performed by licensed medical professionals with extensive training and experience.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h3>Premium Products</h3>
+                        <p>We use only medical-grade equipment and premium skincare products for optimal results.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h3>Customized Approach</h3>
+                        <p>Every treatment is tailored to your unique needs and aesthetic goals for personalized care.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Preview -->
+        <section class="section">
+            <div class="container split">
+                <div class="split-content">
+                    <h2>Chicago's Sanctuary for Beauty & Wellness</h2>
+                    <p>Since 2010, Essence Medspa & Wellness Center has been serving the Jefferson Park community and greater Chicago area with exceptional aesthetic treatments and wellness services.</p>
+                    <p>Our mission is to help you look and feel your best through a combination of advanced medical aesthetics and holistic wellness approaches in a serene, welcoming environment.</p>
+                    <div style="margin-top: 2rem;">
+                        <a href="/about" class="btn btn-primary">Our Story</a>
+                    </div>
+                </div>
+                <div class="split-image">
+                    <img src="/images/medspa/spa-interior.jpg" alt="Essence Medspa interior in Jefferson Park Chicago">
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Client Experiences</h2>
+                    <p>See what our clients are saying about their treatments</p>
+                </div>
+                
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-content">
+                            <p>"The HydraFacial gave me instant glow! My skin has never felt so clean and refreshed. The esthetician was incredibly knowledgeable."</p>
+                            <p><strong>- Maria L., Chicago</strong></p>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-content">
+                            <p>"I've been getting Botox at Essence for years. They always make me look natural and refreshed, never overdone. Highly recommend!"</p>
+                            <p><strong>- James T., Jefferson Park</strong></p>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-content">
+                            <p>"The massage therapy relieved my chronic back pain. The therapist identified my problem areas and created a customized treatment plan."</p>
+                            <p><strong>- Sarah K., North Chicago</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="section">
+            <div class="container">
+                <div class="split split-reverse">
+                    <div class="split-content">
+                        <h2>Ready to Transform Your Skin & Wellness?</h2>
+                        <p>Book your consultation today and discover how our personalized treatments can help you achieve your aesthetic goals. Our team will create a customized plan tailored to your unique needs.</p>
+                        <div class="hero-cta">
+                            <a href="/book-now" class="btn btn-primary">Book Appointment</a>
+                            <a href="tel:17735551234" class="btn btn-outline">Call Us Now</a>
+                        </div>
+                    </div>
+                    <div class="split-image">
+                        <img src="/images/medspa/consultation.jpg" alt="Skin consultation at Essence Medspa Chicago">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Essence Medspa & Wellness</h4>
+                    <p>Chicago's premier destination for medical aesthetics and holistic wellness services.</p>
+                    <p>6413 N Kinzua Ave<br>Chicago, IL 60646</p>
+                    <p><a href="tel:17735551234">(773) 555-1234</a></p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="/botox-chicago">Botox & Fillers</a></li>
+                        <li><a href="/hydrafacial-chicago">HydraFacial</a></li>
+                        <li><a href="/chemical-peels-chicago">Chemical Peels</a></li>
+                        <li><a href="/massage-therapy-chicago">Massage Therapy</a></li>
+                        <li><a href="/body-treatments">Body Treatments</a></li>
+                        <li><a href="/iv-therapy-chicago">IV Therapy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="/blog">Blog</a></li>
+                        <li><a href="/skincare-products">Skincare Products</a></li>
+                        <li><a href="/gift-cards">Gift Cards</a></li>
+                        <li><a href="/financing">Financing</a></li>
+                        <li><a href="/faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <ul class="footer-links">
+                        <li><a href="/contact">Contact Us</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/careers">Careers</a></li>
+                        <li><a href="/reviews">Reviews</a></li>
+                        <li><a href="/events">Events</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Essence Medspa & Wellness Center. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('navMenu').classList.toggle('active');
+        });
+        
+        // Schema markup
+        const schema = {
+            "@context": "https://schema.org",
+            "@type": "MedicalBusiness",
+            "name": "Essence Medspa & Wellness Center",
+            "description": "Chicago's premier medspa & wellness center offering Botox, fillers, HydraFacial, massage therapy, and holistic wellness services.",
+            "medicalSpecialty": "Dermatology",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "6413 N Kinzua Ave",
+                "addressLocality": "Chicago",
+                "addressRegion": "IL",
+                "postalCode": "60646",
+                "addressCountry": "US"
+            },
+            "areaServed": "Chicago, Jefferson Park, North Chicago",
+            "telephone": "+1-773-555-1234",
+            "openingHours": "Mo-Fr 09:00-18:00, Sa 09:00-16:00",
+            "priceRange": "$$",
+            "url": "https://www.essencemedspachicago.com"
+        };
+        
+        const script = document.createElement('script');
+        script.type = 'application/ld+json';
+        script.text = JSON.stringify(schema);
+        document.head.appendChild(script);
+    </script>
+</body>
+</html>

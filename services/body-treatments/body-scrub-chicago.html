@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Luxury Body Scrub in Chicago for $189. Exfoliate, hydrate, and renew skin with warm beach stones. Experience a Bali-inspired glow at Essence Medspa."/>
+  <meta name="robots" content="index, follow"/>
+  <title>Body Scrub Chicago | Hydrating Exfoliation Treatment | Essence Medspa</title>
+
+  <!-- Preconnect & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #6366f1;
+      --primary-dark: #4f46e5;
+      --accent: #06b6d4;
+      --success: #10b981;
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --ink: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --gradient: linear-gradient(135deg, #6366f1 0%, #06b6d4 100%);
+      --hero-gradient: radial-gradient(circle at top right, rgba(99, 102, 241, 0.1), transparent 70%), radial-gradient(circle at bottom left, rgba(6, 182, 212, 0.1), transparent 70%);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', sans-serif;
+      color: var(--ink);
+      background-color: var(--bg);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 9999px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      font-size: clamp(0.875rem, 4vw, 1rem);
+    }
+
+    .btn-primary {
+      background: var(--gradient);
+      color: white;
+      border: none;
+      min-height: 44px;
+    }
+
+    .btn-primary:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px -5px rgba(99, 102, 241, 0.3);
+    }
+
+    .btn-outline {
+      background: white;
+      color: var(--primary);
+      border: 2px solid var(--primary);
+      min-height: 44px;
+    }
+
+    .btn-outline:hover {
+      background: var(--primary);
+      color: white;
+    }
+
+    /* Header */
+    header {
+      background: white;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.5rem;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .menu {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .menu a {
+      font-weight: 500;
+      color: var(--ink);
+      position: relative;
+    }
+
+    .menu a:after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--gradient);
+      transition: width 0.3s ease;
+    }
+
+    .menu a:hover:after {
+      width: 100%;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 120px 0;
+      background: var(--hero-gradient) var(--surface);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--success);
+      color: white;
+      padding: 6px 16px;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      margin-bottom: 24px;
+    }
+
+    .price-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--success);
+      color: white;
+      padding: 6px 12px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.875rem;
+      margin: 16px 0;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 8vw, 3.5rem);
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 16px;
+      max-width: 70ch;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.125rem;
+      max-width: 65ch;
+      margin: 0 auto 32px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* Section Layout */
+    section {
+      padding: 80px 0;
+      background: var(--bg);
+    }
+
+    section:nth-child(even) {
+      background: var(--surface);
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .split.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .split-content h2 {
+      font-size: 2rem;
+      color: var(--ink);
+      margin-bottom: 24px;
+    }
+
+    .split-content p {
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .pill-tag {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      padding: 6px 12px;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+
+    .location {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 16px;
+    }
+
+    /* Benefits Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .feature-card {
+      background: var(--gradient);
+      color: white;
+      padding: 24px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .feature-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+
+    .feature-card p {
+      opacity: 0.9;
+      font-size: 0.95rem;
+    }
+
+    /* Process Section */
+    .process-steps {
+      counter-reset: step-counter;
+      margin-top: 32px;
+    }
+
+    .step {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 32px;
+      align-items: flex-start;
+    }
+
+    .step::before {
+      counter-increment: step-counter;
+      content: counter(step-counter);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      background: var(--primary);
+      color: white;
+      border-radius: 50%;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .step-content h3 {
+      margin-bottom: 8px;
+      font-size: 1.25rem;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 24px;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      padding: 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--primary);
+      color: white;
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) {
+      background: var(--surface);
+    }
+
+    /* FAQ */
+    .faq-container {
+      max-width: 800px;
+      margin: 40px auto 0;
+    }
+
+    details {
+      margin-bottom: 16px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    summary {
+      padding: 16px 24px;
+      cursor: pointer;
+      font-weight: 600;
+      background: var(--surface);
+      transition: background 0.2s ease;
+    }
+
+    summary:hover {
+      background: #e2e8f0;
+    }
+
+    details[open] summary {
+      background: var(--primary);
+      color: white;
+    }
+
+    details p {
+      padding: 16px 24px;
+      background: white;
+      margin: 0;
+    }
+
+    /* Final CTA */
+    .final-cta {
+      text-align: center;
+      padding: 100px 0;
+      background: var(--hero-gradient) var(--surface);
+    }
+
+    .final-cta h2 {
+      font-size: 2.5rem;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 24px;
+      max-width: 60ch;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .final-cta p {
+      color: var(--muted);
+      max-width: 50ch;
+      margin: 0 auto 32px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--ink);
+      color: white;
+      padding: 60px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .footer-links h4 {
+      margin-bottom: 16px;
+      font-size: 1.125rem;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 8px;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .address {
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .split {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .menu {
+        gap: 16px;
+        font-size: 0.9rem;
+      }
+
+      .hero-buttons, .final-cta .btn {
+        width: 100%;
+        max-width: 300px;
+      }
+
+      .faq-container details summary {
+        padding: 16px;
+      }
+
+      .faq-container details p {
+        padding: 16px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="/" class="logo">Essence Medspa</a>
+        <ul class="menu">
+          <li><a href="/">Home</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/about-us">About</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/products">Products</a></li>
+          <li><a href="/gift-cards">Gift Cards</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="badge">Body Treatments</div>
+      <h1>Body Scrub Treatment in Chicago</h1>
+      <p>Exfoliate, hydrate, and renew your skin’s moisture balance with our luxury body scrub. Wrapped in warm beach stones, you’ll leave glowing like you’ve just returned from Bali.</p>
+      <div class="price-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+          <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zM4.5 7.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5zm0 2a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5z"/>
+        </svg>
+        $189
+      </div>
+      <div class="hero-buttons">
+        <a href="/contact" class="btn btn-primary">Book Now</a>
+        <a href="tel:+17735551234" class="btn btn-outline">Call Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro Section -->
+  <section>
+    <div class="container">
+      <div class="split">
+        <div class="split-content">
+          <h2>What Is Our Signature Body Scrub?</h2>
+          <p>Our luxury Body Scrub is a full-spectrum treatment designed to exfoliate dead skin, restore hydration, and deeply nourish your body. Using natural sea salts and botanical oils, we gently slough away dullness while warm beach stones ease muscle tension — leaving your skin irresistibly soft and glowing with a tropical radiance.</p>
+          <div>
+            <span class="pill-tag">✨ Island Glow</span>
+            <span class="pill-tag">🌊 Hydrating Exfoliation</span>
+            <span class="pill-tag">🪨 Warm Stone Therapy</span>
+            <span class="pill-tag">⏱️ 75-Minute Escape</span>
+          </div>
+          <p class="location">Serving Jefferson Park and North Chicago since 2010<br>6413 N Kinzua Ave, Chicago, IL 60646</p>
+        </div>
+        <div>
+          <img src="/images/medspa/body-scrub-treatment.jpg" alt="Body scrub treatment at Essence Medspa Chicago" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section>
+    <div class="container">
+      <div class="split reverse">
+        <div class="split-content">
+          <h2>Why Choose Our Body Scrub?</h2>
+          <p>This treatment goes beyond basic exfoliation. It's a sensory journey that combines physical renewal with deep relaxation. Perfect before a special event or as a monthly ritual for glowing, healthy skin.</p>
+          <div class="grid-3">
+            <div class="feature-card">
+              <h3>Deep Exfoliation</h3>
+              <p>Removes dead skin cells and unclogs pores for smoother, brighter skin.</p>
+            </div>
+            <div class="feature-card">
+              <h3>Intense Hydration</h3>
+              <p>Restores moisture balance with nourishing oils and botanical extracts.</p>
+            </div>
+            <div class="feature-card">
+              <h3>Muscle Relaxation</h3>
+              <p>Warm stones ease tension in the back, shoulders, and limbs.</p>
+            </div>
+          </div>
+          <p><strong>Luxury Ingredients:</strong></p>
+          <div>
+            <span class="pill-tag">🧂 Sea Salt & Sugar</span>
+            <span class="pill-tag">🥥 Coconut Oil</span>
+            <span class="pill-tag">🌺 Essential Oils</span>
+            <span class="pill-tag">🪨 Basalt Stones</span>
+          </div>
+        </div>
+        <div>
+          <img src="/images/medspa/body-scrub-after.jpg" alt="Smooth glowing skin after body scrub at Essence Medspa Chicago" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Treatment Process -->
+  <section>
+    <div class="container">
+      <div class="split">
+        <div class="split-content">
+          <h2>Your Body Scrub Experience</h2>
+          <p>From the moment you enter, you’ll be transported to a serene island oasis. Our licensed therapists guide you through a 75-minute ritual designed for total renewal.</p>
+          <ol class="process-steps">
+            <li class="step">
+              <div class="step-content">
+                <h3>Welcome & Prep</h3>
+                <p>You’ll be guided to a private suite, offered herbal tea, and prepped for your treatment.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-content">
+                <h3>Exfoliating Scrub</h3>
+                <p>A blend of sea salt, sugar, and tropical oils is massaged over arms, legs, back, and feet.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-content">
+                <h3>Hydrating Mask</h3>
+                <p>A rich moisturizing mask is applied to lock in hydration and nourish the skin.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-content">
+                <h3>Warm Stone Wrap</h3>
+                <p>Smooth, heated basalt stones are placed along your spine and limbs to melt away tension.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-content">
+                <h3>Final Moisturizing</h3>
+                <p>A silky body butter is applied for lasting softness and glow.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <img src="/images/medspa/body-scrub-process.jpg" alt="Body scrub treatment process at Essence Medspa Chicago" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Candidates & Results -->
+  <section>
+    <div class="container">
+      <div class="split reverse">
+        <div class="split-content">
+          <h2>Who Should Try It & What to Expect</h2>
+          <h3>Ideal For:</h3>
+          <ul style="margin-bottom: 24px; color: var(--muted);">
+            <li>✔️ Dry or rough skin on legs, arms, or back</li>
+            <li>✔️ Pre-event glow (weddings, vacations, photoshoots)</li>
+            <li>✔️ Post-winter skin renewal</li>
+            <li>✔️ Anyone needing deep relaxation and muscle relief</li>
+          </ul>
+          <h3>Immediate & Lasting Results:</h3>
+          <ul style="color: var(--muted);">
+            <li>✨ <strong>Right After:</strong> Silky, radiant skin with zero flakiness</li>
+            <li>💧 <strong>24–48 Hours:</strong> Deeper hydration and improved texture</li>
+            <li>🌙 <strong>1 Week:</strong> Smoother skin, better product absorption</li>
+            <li>🗓️ <strong>Monthly:</strong> Long-term improvement in skin health</li>
+          </ul>
+        </div>
+        <div>
+          <img src="/images/medspa/client-relaxing.jpg" alt="Client enjoying warm stone therapy during body scrub at Essence Medspa Chicago" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison Table -->
+  <section>
+    <div class="container">
+      <h2 style="text-align: center; font-size: 2rem; margin-bottom: 24px;">Why Our Body Scrub Stands Out</h2>
+      <p style="text-align: center; color: var(--muted); max-width: 65ch; margin: 0 auto;">We blend luxury, science, and wellness for a truly transformative experience.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Essence Medspa</th>
+            <th>Standard Spas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Exfoliation Method</td>
+            <td>✅ Natural Sea Salt & Sugar Blend</td>
+            <td>❌ Synthetic Microbeads</td>
+          </tr>
+          <tr>
+            <td>Hydration Level</td>
+            <td>✅ Triple-Phase Moisture Infusion</td>
+            <td>❌ One-Step Lotion</td>
+          </tr>
+          <tr>
+            <td>Therapy Add-On</td>
+            <td>✅ Warm Beach Stone Wrap</td>
+            <td>❌ None</td>
+          </tr>
+          <tr>
+            <td>Skin Analysis</td>
+            <td>✅ Pre-Treatment Skin Assessment</td>
+            <td>❌ Generic Application</td>
+          </tr>
+          <tr>
+            <td>Aftercare Kit</td>
+            <td>✅ Take-Home Sample & Tips</td>
+            <td>❌ No Follow-Up</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Safety & Aftercare -->
+  <section>
+    <div class="container">
+      <div class="split">
+        <div class="split-content">
+          <h2>Aftercare & Tips</h2>
+          <p>Your skin will be more receptive after exfoliation. We recommend the following to extend your glow:</p>
+          <ul style="color: var(--muted); margin-top: 16px;">
+            <li>✅ Avoid hot showers for 24 hours</li>
+            <li>✅ Skip harsh soaps or loofahs for 2 days</li>
+            <li>✅ Moisturize daily with fragrance-free lotion</li>
+            <li>✅ Avoid direct sun; use SPF on exposed areas</li>
+            <li>✅ Schedule every 4–6 weeks for best results</li>
+          </ul>
+          <p><em>Not recommended for active rashes, open wounds, or severe sunburn.</em></p>
+        </div>
+        <div>
+          <img src="/images/medspa/aftercare-products.jpg" alt="Take-home body care products after body scrub at Essence Medspa Chicago" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Services -->
+  <section>
+    <div class="container">
+      <h2 style="text-align: center; font-size: 2rem; margin-bottom: 40px;">Enhance Your Experience</h2>
+      <div class="grid-3">
+        <a href="/back-facial-chicago">
+          <img src="/images/medspa/back-facial-treatment.jpg" alt="Back facial treatment at Essence Medspa Chicago" />
+          <h3 style="margin: 16px 0; font-size: 1.25rem;">Back Facial</h3>
+          <p style="color: var(--muted);">Clear acne and prevent breakouts on the back.</p>
+        </a>
+        <a href="/waxing-chicago">
+          <img src="/images/medspa/waxing-service.jpg" alt="Waxing service at Essence Medspa Chicago" />
+          <h3 style="margin: 16px 0; font-size: 1.25rem;">Waxing</h3>
+          <p style="color: var(--muted);">Smooth results with hypoallergenic wax.</p>
+        </a>
+        <a href="/deep-tissue-massage-chicago">
+          <img src="/images/medspa/deep-tissue-massage.jpg" alt="Deep tissue massage at Essence Medspa Chicago" />
+          <h3 style="margin: 16px 0; font-size: 1.25rem;">Deep Tissue Massage</h3>
+          <p style="color: var(--muted);">Relieve chronic tension and improve mobility.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section style="background: var(--surface);">
+    <div class="container">
+      <h2 style="text-align: center; font-size: 2rem; margin-bottom: 40px;">Frequently Asked Questions</h2>
+      <div class="faq-container">
+        <details>
+          <summary>How often should I get a body scrub?</summary>
+          <p>We recommend every 4–6 weeks to maintain smooth, glowing skin and support healthy cell turnover.</p>
+        </details>
+        <details>
+          <summary>Is it safe for sensitive skin?</summary>
+          <p>Yes — we customize the scrub texture and oils based on your skin type. A patch test is performed if needed.</p>
+        </details>
+        <details>
+          <summary>Can I combine it with a massage?</summary>
+          <p>Absolutely! Many clients add a 30- or 60-minute massage. Ask about our “Island Escape” package at checkout.</p>
+        </details>
+        <details>
+          <summary>Will I feel sticky afterward?</summary>
+          <p>No — we fully absorb the oils and butters. You’ll feel soft, not greasy, and can dress immediately.</p>
+        </details>
+        <details>
+          <summary>Do I need to shower before or after?</summary>
+          <p>No pre-shower needed. We provide a private space to freshen up post-treatment if desired.</p>
+        </details>
+        <details>
+          <summary>Is it suitable during pregnancy?</summary>
+          <p>Yes, with provider approval. We use gentle pressure and avoid certain essential oils for prenatal safety.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2>Step Into Your Island Glow</h2>
+      <p>Transform your skin and soothe your soul with Chicago’s most luxurious body scrub experience.</p>
+      <div class="hero-buttons">
+        <a href="/contact" class="btn btn-primary">Book Your Escape</a>
+        <a href="tel:+17735551234" class="btn btn-outline">Call Us Today</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="/body-scrub-chicago">Body Scrub</a></li>
+            <li><a href="/back-facial-chicago">Back Facial</a></li>
+            <li><a href="/waxing-chicago">Waxing</a></li>
+            <li><a href="/deep-tissue-massage-chicago">Deep Tissue Massage</a></li>
+            <li><a href="/spa-packages-chicago">Day Packages</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Learn</h4>
+          <ul>
+            <li><a href="/blog/wellness">Wellness Tips</a></li>
+            <li><a href="/blog/skincare-tips">Body Care Guides</a></li>
+            <li><a href="/about-us">Our Philosophy</a></li>
+            <li><a href="/contact">Visit Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="/products">Body Care Products</a></li>
+            <li><a href="/gm-collins-skincare">GM Collins</a></li>
+            <li><a href="/image-skincare-products">Image Skincare</a></li>
+            <li><a href="/gift-cards">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p class="address">
+            6413 N Kinzua Ave<br>
+            Chicago, IL 60646<br>
+            <br>
+            <strong>Phone:</strong> <a href="tel:+17735551234">(773) 555-1234</a><br>
+            <strong>Email:</strong> <a href="mailto:info@essencemedspa.com">info@essencemedspa.com</a><br>
+            <strong>Hours:</strong> Mon–Sat: 9am–7pm
+          </p>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Essence Medspa & Wellness Center. All rights reserved. Serving Jefferson Park, North Chicago, and surrounding areas.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Essence Medspa & Wellness Center",
+    "url": "https://www.essencemedspa.com",
+    "logo": "https://www.essencemedspa.com/images/logo.png",
+    "image": "https://www.essencemedspa.com/images/og/body-scrub-hero.jpg",
+    "description": "Luxury Body Scrub treatment in Chicago for $189. Exfoliate, hydrate, and renew skin with warm beach stones for a Bali-inspired glow.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6413 N Kinzua Ave",
+      "addressLocality": "Chicago",
+      "addressRegion": "IL",
+      "postalCode": "60646",
+      "addressCountry": "US"
+    },
+    "telephone": "+17735551234",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "247"
+    },
+    "availableService": {
+      "@type": "Service",
+      "name": "Body Scrub Treatment",
+      "serviceType": "Body Exfoliation & Hydration",
+      "description": "Luxury body scrub with natural exfoliants, tropical oils, and warm stone therapy for glowing, soft skin.",
+      "offers": {
+        "@type": "Offer",
+        "price": "189",
+        "priceCurrency": "USD",
+        "url": "https://www.essencemedspa.com/body-scrub-chicago"
+      },
+      "areaServed": "Chicago, IL"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How often should I get a body scrub?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We recommend every 4–6 weeks to maintain smooth, glowing skin and support healthy cell turnover."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it safe for sensitive skin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we customize the scrub texture and oils based on your skin type. A patch test is performed if needed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I combine it with a massage?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Absolutely! Many clients add a 30- or 60-minute massage. Ask about our “Island Escape” package at checkout."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will I feel sticky afterward?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No — we fully absorb the oils and butters. You’ll feel soft, not greasy, and can dress immediately."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to shower before or after?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No pre-shower needed. We provide a private space to freshen up post-treatment if desired."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it suitable during pregnancy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, with provider approval. We use gentle pressure and avoid certain essential oils for prenatal safety."
+        }
+      }
+    ]
+  }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Basic sitemap for Essence Medspa. List your important pages
+  here so search engines can discover them more easily. When
+  you add new pages (e.g. additional services or blog posts)
+  you should update this file accordingly. Replace the domain
+  with your production domain when deploying.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://essence-medspa.com/</loc>
+  </url>
+  <url>
+    <loc>https://essence-medspa.com/services/botox-chicago.html</loc>
+  </url>
+  <url>
+    <loc>https://essence-medspa.com/services/massage-therapy-chicago.html</loc>
+  </url>
+</urlset>

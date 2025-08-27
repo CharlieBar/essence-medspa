@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>IV Therapy Chicago | Hydration & Vitamin Drips | Essence Medspa</title>
+  <meta name="description" content="Feel revived fast with IV Therapy in Chicago at Essence Medspa. Hydration, immunity, energy, and beauty drips—physician-formulated, safely administered. Book a consultation." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="canonical" href="https://essence-medspa.com/iv-therapy-chicago" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="IV Therapy Chicago | Essence Medspa & Wellness Center" />
+  <meta property="og:description" content="Hydration & vitamin drips for wellness, recovery, and glow. Physician-formulated, administered by licensed professionals in Jefferson Park." />
+  <meta property="og:url" content="https://essence-medspa.com/iv-therapy-chicago" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://essence-medspa.com/images/og/iv-therapy-chicago-hero.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IV Therapy Chicago | Essence Medspa" />
+  <meta name="twitter:description" content="Hydration & vitamin infusions—safe, effective, and personalized." />
+  <meta name="twitter:image" content="https://essence-medspa.com/images/og/iv-therapy-chicago-hero.jpg" />
+
+  <!-- Essentials -->
+  <link rel="icon" href="/favicon.ico" />
+  <meta name="theme-color" content="#6366f1" />
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    
+    :root {
+      --primary: #6366f1;
+      --primary-dark: #4f46e5;
+      --primary-light: #a5b4fc;
+      --secondary: #f59e0b;
+      --accent: #06b6d4;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --error: #ef4444;
+      --background: #ffffff;
+      --surface: #f8fafc;
+      --surface-hover: #f1f5f9;
+      --ink: #0f172a;
+      --ink-light: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+      --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+      --gradient-hero: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--ink);
+      margin: 0;
+      line-height: 1.6;
+      font-size: 16px;
+      background: var(--background);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: clamp(16px, 3vw, 32px);
+    }
+
+    /* HERO */
+    .hero {
+      background: var(--gradient-hero);
+      border-bottom: 1px solid var(--border);
+      padding: 80px 0 100px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: -50%;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(ellipse at center, rgba(99,102,241,.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-content { position: relative; z-index: 2; }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--gradient-primary); color: #fff;
+      padding: 8px 16px; border-radius: 50px; font-weight: 600; font-size: .875rem;
+      box-shadow: var(--shadow); margin-bottom: 24px; animation: fadeInUp .6s ease-out;
+    }
+    .badge::before { content: '💧'; font-size: 1.1em; }
+
+    h1 {
+      font-size: clamp(36px, 5vw, 56px); font-weight: 700; margin: 0 0 24px; line-height: 1.1;
+      background: linear-gradient(135deg, var(--ink) 0%, var(--primary) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+      animation: fadeInUp .6s ease-out .2s both;
+    }
+
+    .hero-subtitle {
+      color: var(--muted); font-size: 1.25rem; max-width: 65ch; margin-bottom: 32px; line-height: 1.6;
+      animation: fadeInUp .6s ease-out .4s both;
+    }
+
+    .cta-row { display: flex; gap: 16px; flex-wrap: wrap; animation: fadeInUp .6s ease-out .6s both; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--gradient-primary); color: #fff;
+      padding: 14px 28px; border-radius: 50px; font-weight: 600; text-decoration: none;
+      transition: all .3s ease; box-shadow: var(--shadow); border: none; cursor: pointer; font-size: 1rem;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+    .btn.outline { background:#fff; color: var(--primary); border:2px solid var(--primary); box-shadow:0 2px 4px rgba(99,102,241,.1); }
+    .btn.outline:hover { background: var(--primary); color:#fff; }
+
+    /* SECTIONS */
+    .section { padding: 80px 0; }
+    .section:nth-child(even) { background: var(--surface); }
+
+    .split { display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: center; }
+    @media (max-width: 980px) { .split { grid-template-columns: 1fr; gap: 40px; } }
+
+    h2 { font-size: clamp(28px, 4vw, 40px); font-weight: 700; margin:0 0 24px; color: var(--ink); line-height: 1.2; }
+    h3 { font-size: 1.5rem; font-weight: 600; margin: 0 0 16px; color: var(--ink); }
+
+    .lead { font-size: 1.25rem; color: var(--ink-light); line-height: 1.7; margin-bottom: 24px; }
+    .muted { color: var(--muted); font-size: .95rem; }
+
+    /* PILLS */
+    .pill {
+      display:inline-flex; align-items:center; padding:8px 16px; background:#fff; border:1px solid var(--border);
+      border-radius:50px; margin:6px 8px 0 0; font-size:.9rem; font-weight:500; transition:all .2s ease;
+      box-shadow:0 2px 4px rgba(0,0,0,.05);
+    }
+    .pill:hover { border-color: var(--primary); background: var(--primary); color:#fff; transform: translateY(-1px); }
+
+    /* GRID & CARDS */
+    .grid { display: grid; gap: 32px; margin-top: 40px; }
+    .grid-3 { grid-template-columns: repeat(3,1fr); }
+    @media (max-width: 980px) { .grid-3 { grid-template-columns: repeat(2,1fr); } }
+    @media (max-width: 640px) { .grid-3 { grid-template-columns: 1fr; } }
+
+    .card {
+      background:#fff; border:1px solid var(--border); border-radius:20px; overflow:hidden; transition:all .3s ease;
+      box-shadow:0 2px 8px rgba(0,0,0,.08); position: relative;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--primary-light); }
+    .card img { width:100%; height:220px; object-fit:cover; }
+    .card .pad { padding:24px; }
+    .feature-card { background: var(--gradient-primary); color:#fff; border:none; }
+    .feature-card h3 { color:#fff; }
+    .feature-card p { color: rgba(255,255,255,.9); }
+
+    /* IMAGES */
+    .full-width-image { width:100%; height:auto; border-radius:20px; box-shadow: var(--shadow); }
+
+    /* TABLE */
+    table { width:100%; border-collapse:separate; border-spacing:0; background:#fff; border-radius:16px; overflow:hidden; box-shadow: var(--shadow); }
+    th, td { padding:16px 20px; text-align:left; border-bottom:1px solid var(--border); }
+    th { background: var(--surface); font-weight:600; color: var(--ink); font-size:.95rem; }
+    tr:last-child td { border-bottom:none; }
+    tr:hover { background: var(--surface); }
+
+    /* FAQ */
+    .faq details { background:#fff; border:1px solid var(--border); border-radius:16px; padding:0; margin-bottom:16px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,.05); transition: all .3s ease; }
+    .faq details:hover { box-shadow: var(--shadow); }
+    .faq details[open] { border-color: var(--primary-light); }
+    .faq summary { font-weight:600; cursor:pointer; padding:20px 24px; background: var(--surface); border-bottom:1px solid var(--border); transition: all .2s ease; position: relative; }
+    .faq summary:hover { background: var(--surface-hover); }
+    .faq summary::after { content:'+'; position:absolute; right:24px; top:50%; transform: translateY(-50%); font-size:1.5rem; color: var(--primary); transition: transform .3s ease; }
+    .faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+    .faq details p { padding:20px 24px; margin:0; color: var(--ink-light); line-height:1.6; }
+
+    /* ANIMATIONS */
+    @keyframes fadeInUp { from { opacity:0; transform: translateY(30px); } to { opacity:1; transform: translateY(0); } }
+
+    /* FINAL CTA */
+    .final-cta { background: var(--gradient-primary); color:#fff; }
+    .final-cta h2 { color:#fff; }
+    .final-cta .lead { color: rgba(255,255,255,.9); }
+    .final-cta .btn { background:#fff; color: var(--primary); }
+    .final-cta .btn:hover { background: var(--surface); color: var(--primary-dark); }
+    .final-cta .btn.outline { background: transparent; color:#fff; border-color:#fff; }
+    .final-cta .btn.outline:hover { background:#fff; color: var(--primary); }
+
+    /* RESPONSIVE */
+    @media (max-width: 640px) {
+      .container { padding:16px; }
+      .hero { padding: 60px 0 80px; }
+      .section { padding: 60px 0; }
+      .cta-row { flex-direction: column; }
+      .btn { width:100%; justify-content:center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="badge">Wellness • IV Vitamin & Hydration</div>
+        <h1>IV Therapy in Chicago</h1>
+        <p class="hero-subtitle">Rehydrate, replenish vitamins, and feel your best—fast. Our physician-formulated drips support energy, immunity, recovery, and radiant skin. Administered by licensed professionals in a calm, clinical-glam space.</p>
+        <div class="cta-row">
+          <a class="btn" href="/contact"><span>Book Free Consultation</span><span>→</span></a>
+          <a class="btn outline" href="tel:+17737631212"><span>📞</span><span>Call (773) 763-1212</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- INTRO -->
+    <section class="section">
+      <div class="container split">
+        <div>
+          <h2>What is IV Therapy?</h2>
+          <p class="lead">Intravenous (IV) Therapy delivers fluids, electrolytes, vitamins, and nutrients directly into the bloodstream for rapid absorption and noticeable effects—no guesswork, no waiting.</p>
+          <p>From quick hydration to targeted wellness blends, we tailor your infusion to your goals after a brief medical screening. Most sessions take 35–60 minutes with little to no downtime.</p>
+
+          <div style="margin: 24px 0;">
+            <span class="pill">⚡ Fast hydration</span>
+            <span class="pill">💊 High bioavailability</span>
+            <span class="pill">🧪 Physician-formulated</span>
+            <span class="pill">🛡️ Licensed administration</span>
+          </div>
+          <p class="muted">📍 Essence Medspa & Wellness Center • 6413 N Kinzua Ave, Chicago, IL 60646</p>
+        </div>
+        <aside>
+          <img src="/images/medspa/iv-therapy-hero-3x2.jpg" alt="IV hydration and vitamin therapy at Essence Medspa Chicago" class="full-width-image" />
+        </aside>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="section" id="benefits">
+      <div class="container">
+        <h2>Why Choose IV Therapy at Essence?</h2>
+        <div class="grid grid-3">
+          <div class="card feature-card">
+            <div class="pad">
+              <h3>💧 Rapid Rehydration</h3>
+              <p>Fluids and electrolytes restore balance quickly, helping you bounce back from travel, workouts, or busy weeks.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="pad">
+              <h3>🛡️ Immunity & Wellness</h3>
+              <p>Support your immune system and overall vitality with targeted vitamins and antioxidants.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="pad">
+              <h3>✨ Beauty & Glow</h3>
+              <p>Nourish skin from within with hydrating blends designed to support brightness and collagen pathways.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 48px;">Popular IV Drips</h3>
+        <div style="margin-top: 20px;">
+          <span class="pill">Myers’ Cocktail</span>
+          <span class="pill">Immunity Shield (C + Zinc)</span>
+          <span class="pill">Hydration Booster</span>
+          <span class="pill">Energy & B-Complex</span>
+          <span class="pill">Beauty Glow (Biotin + C)</span>
+          <span class="pill">Recovery & Performance</span>
+        </div>
+        <p class="muted" style="margin-top: 16px;">Customizations may be available based on your health history and goals. Full ingredients are reviewed during your consultation.</p>
+      </div>
+    </section>
+
+    <!-- DRIP SHOWCASE -->
+    <section class="section" id="drips">
+      <div class="container">
+        <div class="grid grid-3">
+          <article class="card">
+            <img src="/images/medspa/iv-beauty-glow-3x2.jpg" alt="Beauty Glow IV for skin hydration and radiance" />
+            <div class="pad">
+              <h3>Beauty Glow</h3>
+              <p>Hydration + vitamin C + biotin to support brightness, elasticity, and that camera-ready glow.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/images/medspa/iv-immunity-3x2.jpg" alt="Immunity Shield IV with Vitamin C and Zinc" />
+            <div class="pad">
+              <h3>Immunity Shield</h3>
+              <p>Vitamin C and zinc blend to support immune defenses—popular before travel or during high-stress seasons.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/images/medspa/iv-hydration-3x2.jpg" alt="Hydration IV drip for quick fluid replacement" />
+            <div class="pad">
+              <h3>Hydration Booster</h3>
+              <p>Electrolyte-balanced fluids for fast rehydration and recovery after workouts or long weeks.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/images/medspa/iv-energy-3x2.jpg" alt="Energy IV with B12 and B-Complex for vitality" />
+            <div class="pad">
+              <h3>Energy & B-Complex</h3>
+              <p>B-vitamins (including B12) to support energy metabolism and focus when you need an extra lift.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/images/medspa/iv-myers-3x2.jpg" alt="Myers’ Cocktail IV classic wellness blend" />
+            <div class="pad">
+              <h3>Myers’ Cocktail</h3>
+              <p>The classic wellness blend—fluids, electrolytes, B-vitamins, and more for balanced support.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/images/medspa/iv-recovery-3x2.jpg" alt="Recovery and performance IV for active lifestyles" />
+            <div class="pad">
+              <h3>Recovery & Performance</h3>
+              <p>Formulated for active lifestyles—rehydration plus nutrients that support post-workout recovery.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INGREDIENTS TABLE -->
+    <section class="section" id="ingredients">
+      <div class="container">
+        <h2>What’s Inside the Drips?</h2>
+        <p class="muted" style="margin-bottom: 24px;">Exact formulas may vary. We review ingredients and contraindications during your visit.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Drip</th>
+              <th>Key Ingredients</th>
+              <th>Ideal For</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Beauty Glow</td><td>Vitamin C, Biotin, Electrolytes</td><td>Skin hydration, brightness, pre-event glow</td></tr>
+            <tr><td>Immunity Shield</td><td>Vitamin C, Zinc</td><td>Immune support during high-stress travel & seasons</td></tr>
+            <tr><td>Hydration Booster</td><td>Electrolytes, Fluids</td><td>Rehydration after travel, heat, or busy weeks</td></tr>
+            <tr><td>Energy & B-Complex</td><td>B-Complex, B12</td><td>Energy metabolism, focus, midweek boost</td></tr>
+            <tr><td>Myers’ Cocktail</td><td>Fluids, Electrolytes, B-Vitamins, Vitamin C</td><td>General wellness & balanced support</td></tr>
+            <tr><td>Recovery & Performance</td><td>Fluids, Electrolytes, B-Vitamins</td><td>Active lifestyles, post-workout recovery</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process">
+      <div class="container split">
+        <div>
+          <h2>Your IV Therapy Experience</h2>
+          <ol>
+            <li><strong>Quick Health Review:</strong> We review your history, goals, and contraindications to choose the right drip.</li>
+            <li><strong>Personalized Selection:</strong> Your provider helps you select the blend that fits your needs today.</li>
+            <li><strong>Comfort-First Placement:</strong> A tiny catheter is placed with sterile technique—most clients relax right away.</li>
+            <li><strong>Infusion & Unwind:</strong> 35–60 minutes to hydrate and recharge in a calm, spa-clinical setting.</li>
+            <li><strong>Aftercare Guidance:</strong> Hydration tips and when to consider your next session.</li>
+          </ol>
+          <div class="cta-row" style="margin-top: 24px;">
+            <a class="btn" href="/contact">Schedule Free Consultation</a>
+            <a class="btn outline" href="/medspa-services">All Medspa Services</a>
+          </div>
+        </div>
+        <aside>
+          <img src="/images/medspa/iv-process-3x2.jpg" alt="Comfortable IV therapy process in a modern medspa setting" class="full-width-image" />
+        </aside>
+      </div>
+    </section>
+
+    <!-- CANDIDATES & TIMELINE -->
+    <section class="section" id="candidates">
+      <div class="container split">
+        <div>
+          <h2>Who’s a Good Candidate?</h2>
+          <ul>
+            <li>Adults seeking hydration or nutrient support with minimal downtime</li>
+            <li>Frequent travelers, busy professionals, and active individuals</li>
+            <li>Clients preparing for or recovering from events, workouts, or long weeks</li>
+            <li>Individuals without contraindications as determined by screening</li>
+          </ul>
+
+          <h3 style="margin-top: 32px;">When Will I Feel It?</h3>
+          <ul>
+            <li><strong>Hydration:</strong> Often noticeable during or shortly after infusion</li>
+            <li><strong>Energy & Clarity:</strong> Common within hours and up to 24–48 hours</li>
+            <li><strong>Duration:</strong> Effects vary by blend, hydration level, and lifestyle</li>
+            <li><strong>Maintenance:</strong> Many clients return every 2–4 weeks</li>
+          </ul>
+        </div>
+        <aside>
+          <img src="/images/medspa/iv-results-3x2.jpg" alt="Relaxed client enjoying post-infusion boost after IV Therapy" class="full-width-image" />
+        </aside>
+      </div>
+    </section>
+
+    <!-- SAFETY -->
+    <section class="section" id="safety">
+      <div class="container split">
+        <div>
+          <h2>Safety & Medical Standards</h2>
+          <ul>
+            <li>IVs are administered by licensed professionals using sterile technique</li>
+            <li>Medical screening with contraindication review at every visit</li>
+            <li>Strict protocols for pregnancy, allergies, and medical conditions</li>
+            <li>Conservative dosing and monitoring for comfort and safety</li>
+            <li>Minor site redness or bruising may occur and typically resolves quickly</li>
+          </ul>
+          <p class="muted">IV Therapy supports wellness and hydration and is not a substitute for medical care. We’ll discuss risks, benefits, and alternatives prior to treatment.</p>
+        </div>
+        <aside>
+          <img src="/images/medspa/iv-safety-3x2.jpg" alt="Licensed medical professional preparing an IV with sterile technique" class="full-width-image" />
+        </aside>
+      </div>
+    </section>
+
+    <!-- RELATED SERVICES -->
+    <section class="section" id="related">
+      <div class="container">
+        <h2>Related & Complementary Treatments</h2>
+        <div class="grid grid-3">
+          <article class="card">
+            <img src="/images/medspa/skin-brightening-iv-3x2.jpg" alt="Glutathione Skin Brightening IV therapy" />
+            <div class="pad">
+              <h3><a href="/skin-brightening-iv-chicago" style="color: var(--ink); text-decoration:none;">Skin Brightening IV (Glutathione)</a></h3>
+              <p>Support a brighter, more even complexion with glutathione’s powerful antioxidant properties.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/images/medspa/hydrafacial-3x2.jpg" alt="HydraFacial treatment for smooth, hydrated skin" />
+            <div class="pad">
+              <h3><a href="/hydrafacial-chicago" style="color: var(--ink); text-decoration:none;">HydraFacial</a></h3>
+              <p>Deeply cleanse, extract, and hydrate for instantly glassy, camera-ready skin.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/images/medspa/prp-3x2.jpg" alt="PRP facial to boost collagen and texture" />
+            <div class="pad">
+              <h3><a href="/prp-facial-chicago" style="color: var(--ink); text-decoration:none;">PRP Facial</a></h3>
+              <p>Collagen-supporting treatment that pairs beautifully with wellness-first skin routines.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <details>
+          <summary>How long does a typical IV session take?</summary>
+          <p>Most infusions take 35–60 minutes depending on the blend and your vein size. We aim for comfort-first placement and a relaxing experience.</p>
+        </details>
+        <details>
+          <summary>Is IV Therapy safe?</summary>
+          <p>When performed by licensed professionals with proper screening, IV Therapy has an excellent safety profile. We follow strict sterile technique and dosing protocols.</p>
+        </details>
+        <details>
+          <summary>How quickly will I feel results?</summary>
+          <p>Hydration is often felt during or shortly after infusion. Energy, focus, and overall vitality may improve within hours and up to 24–48 hours.</p>
+        </details>
+        <details>
+          <summary>How often should I get IV Therapy?</summary>
+          <p>Frequency varies by goals and lifestyle. Many clients visit every 2–4 weeks. We’ll personalize a schedule after your consultation.</p>
+        </details>
+        <details>
+          <summary>Can IV Therapy help before an event or travel?</summary>
+          <p>Yes—pre-event and pre-travel drips are popular to support hydration and wellness. Schedule at least a day prior for best comfort.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section final-cta">
+      <div class="container split">
+        <div>
+          <h2>Ready to Rehydrate & Recharge?</h2>
+          <p class="lead">Book your complimentary consultation and let’s choose the perfect drip for your wellness goals.</p>
+          <div class="cta-row">
+            <a class="btn" href="/contact">Book Free Consultation</a>
+            <a class="btn outline" href="tel:+17737631212">Call (773) 763-1212</a>
+          </div>
+        </div>
+        <aside>
+          <img src="/images/medspa/consult-3x2.jpg" alt="Welcoming consultation area at Essence Medspa Chicago" class="full-width-image" />
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- JSON-LD (Service + LocalBusiness) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "IV Therapy",
+    "serviceType": "Intravenous Hydration and Vitamin Therapy",
+    "description": "Hydration and vitamin IV drips for wellness, energy, immunity, recovery, and beauty—administered by licensed professionals in Chicago.",
+    "areaServed": {
+      "@type": "City",
+      "name": "Chicago",
+      "addressRegion": "Illinois"
+    },
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "Essence Medspa & Wellness Center",
+      "telephone": "+1-773-763-1212",
+      "image": "https://essence-medspa.com/images/og/iv-therapy-chicago-hero.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "6413 N Kinzua Ave",
+        "addressLocality": "Chicago",
+        "addressRegion": "IL",
+        "postalCode": "60646",
+        "addressCountry": "US"
+      },
+      "url": "https://essence-medspa.com/",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "127"
+      },
+      "priceRange": "$",
+      "openingHours": "Mo-Fr 09:00-19:00, Sa 09:00-17:00"
+    },
+    "url": "https://essence-medspa.com/iv-therapy-chicago",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "IV Therapy Menu",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Myers’ Cocktail", "url": "https://essence-medspa.com/iv-therapy-chicago#drips" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Immunity Shield (Vitamin C + Zinc)", "url": "https://essence-medspa.com/iv-therapy-chicago#drips" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hydration Booster", "url": "https://essence-medspa.com/iv-therapy-chicago#drips" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Energy & B-Complex (incl. B12)", "url": "https://essence-medspa.com/iv-therapy-chicago#drips" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Beauty Glow (Biotin + C)", "url": "https://essence-medspa.com/iv-therapy-chicago#drips" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Recovery & Performance", "url": "https://essence-medspa.com/iv-therapy-chicago#drips" } }
+      ]
+    },
+    "offers": {
+      "@type": "Offer",
+      "name": "Free IV Therapy Consultation",
+      "description": "Complimentary consultation to personalize your IV drip.",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <!-- Scripts: smooth scroll, animations, hover effects -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Smooth scroll
+      const links = document.querySelectorAll('a[href^="#"]');
+      links.forEach(link => {
+        link.addEventListener('click', function(e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      // Fade-in on scroll
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+      document.querySelectorAll('.section').forEach(section => {
+        section.style.opacity = '0';
+        section.style.transform = 'translateY(30px)';
+        section.style.transition = 'all 0.6s ease-out';
+        observer.observe(section);
+      });
+
+      // Single-open FAQ
+      const details = document.querySelectorAll('details');
+      details.forEach(detail => {
+        detail.addEventListener('toggle', function() {
+          if (this.open) details.forEach(other => { if (other !== this && other.open) other.open = false; });
+        });
+      });
+
+      // Pill micro-interactions
+      document.querySelectorAll('.pill').forEach(pill => {
+        pill.addEventListener('mouseenter', function() { this.style.transform = 'translateY(-2px) scale(1.05)'; });
+        pill.addEventListener('mouseleave', function() { this.style.transform = 'translateY(0) scale(1)'; });
+      });
+
+      // Card parallax
+      document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('mousemove', function(e) {
+          const rect = this.getBoundingClientRect();
+          const x = e.clientX - rect.left, y = e.clientY - rect.top;
+          const rx = (y - rect.height/2) / 20, ry = (rect.width/2 - x) / 20;
+          this.style.transform = `perspective(1000px) rotateX(${rx}deg) rotateY(${ry}deg) translateZ(10px)`;
+        });
+        card.addEventListener('mouseleave', function() {
+          this.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateZ(0)';
+        });
+      });
+    });
+
+    // CTA ripple
+    document.querySelectorAll('.btn').forEach(button => {
+      button.addEventListener('click', function(e) {
+        const ripple = document.createElement('span');
+        const rect = this.getBoundingClientRect();
+        const size = Math.max(rect.width, rect.height);
+        const x = e.clientX - rect.left - size/2;
+        const y = e.clientY - rect.top - size/2;
+        Object.assign(ripple.style, {
+          width: size+'px', height: size+'px', left: x+'px', top: y+'px',
+          position:'absolute', borderRadius:'50%', background:'rgba(255,255,255,.6)',
+          transform:'scale(0)', animation:'ripple .6s linear', pointerEvents:'none'
+        });
+        this.style.position = 'relative'; this.style.overflow = 'hidden';
+        this.appendChild(ripple); setTimeout(() => ripple.remove(), 600);
+      });
+    });
+
+    // Ripple keyframes
+    const style = document.createElement('style');
+    style.textContent = `@keyframes ripple { to { transform: scale(4); opacity: 0; } }`;
+    document.head.appendChild(style);
+  </script>
+
+  <!-- Schema Markup for FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How long does a typical IV session take?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Most infusions take 35–60 minutes depending on the blend and your vein size. We aim for comfort-first placement and a relaxing experience." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is IV Therapy safe?",
+        "acceptedAnswer": { "@type": "Answer", "text": "When performed by licensed professionals with proper screening, IV Therapy has an excellent safety profile. We follow strict sterile technique and dosing protocols." }
+      },
+      {
+        "@type": "Question",
+        "name": "How quickly will I feel results?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Hydration is often felt during or shortly after infusion. Energy, focus, and overall vitality may improve within hours and up to 24–48 hours." }
+      },
+      {
+        "@type": "Question",
+        "name": "How often should I get IV Therapy?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Frequency varies by goals and lifestyle. Many clients visit every 2–4 weeks. We’ll personalize a schedule after your consultation." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can IV Therapy help before an event or travel?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes—pre-event and pre-travel drips are popular to support hydration and wellness. Schedule at least a day prior for best comfort." }
+      }
+    ]
+  }
+  </script>
+</body>
+</html>
